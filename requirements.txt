@@ -1,0 +1,8 @@
+streamlit
+google-genai
+edge-tts
+matplotlib
+numpy
+SpeechRecognition
+pypdf
+plotly
